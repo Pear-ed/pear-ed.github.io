@@ -266,9 +266,6 @@
             "title": "Dietes grandiflora, Leucanthemum × superbum",
             "edition": "3/5"
         },
-        {
-
-        },
 
         {
             "id": "h_55",
@@ -313,14 +310,14 @@
             "title": "Gloriosa superba",
             "edition": "Sold out"
         },{
-            "id": "c_90",
-            "image": "img/print/c_90.jpg",
+            "id": "h_90",
+            "image": "img/print/h_90.jpg",
             "title": "Bauhinia tomentosa",
             "edition": "Sold out"
         },
         {
-            "id": "c_92",
-            "image": "img/print/c_92.jpg",
+            "id": "h_12",
+            "image": "img/print/h_12.jpg",
             "title": "Ipomoea",
             "edition": "Sold out"
         }
