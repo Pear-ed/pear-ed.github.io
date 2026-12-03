@@ -1,45 +1,86 @@
 {
     "prints": [
         {
+            "id": "h_80",
+            "image": "img/print/h_80.jpg",
+            "title": "Stachyurus chinensis",
+            "edition": "3/5"
+        },
+        {
+            "id": "h_18",
+            "image": "img/print/h_18.jpg",
+            "title": "Leonitis leonorus, Nasturtium",
+            "edition": "3/5"
+        },
+        {
+            "id": "h_84",
+            "image": "img/print/h_84.jpg",
+            "title": "Anthriscus sylvestris",
+            "edition": "Edition 1/5" },
+        {
+            "id": "c_6",
+            "image": "img/print/c_6.jpg",
+            "title": "Six of the bests",
+            "edition": "2/5"
+        },
+                {
+            "id": "h_45",
+            "image": "img/print/h_45.jpg",
+            "title": "Salix carprea, Orchid",
+            "edition": "1/5"
+        },
+                {
+            "id": "c_4",
+            "image": "img/print/c_4.jpg",
+            "title": "Woven Phlox & one Delphinium",
+            "edition": "1/5"
+        },
+                {
+            "id": "h_48",
+            "image": "img/print/h_48.jpg",
+            "title": "Billbergia nutans",
+            "edition": "3/5"
+        },
+                {
+            "id": "h_47",
+            "image": "img/print/h_47.jpg",
+            "title": "Aechmea gamosepala",
+            "edition": "2/5"
+        },
+                {
+            "id": "c_14",
+            "image": "img/print/c_14.jpg",
+            "title": "Tacca chantrieri (Bat flowers)",
+            "edition": "2/5"
+        },
+        {
             "id": "h_88",
             "image": "img/print/h_88.jpg",
             "title": "Anemone hupehensis",
-            "edition": "1/5"
+            "edition": "2/5"
         },
         {
             "id": "h_86",
             "image": "img/print/h_86.jpg",
             "title": "Papaver",
-            "edition": "1/5"
+            "edition": "4/5"
+        },
+                    {
+            "id": "c_15",
+            "image": "img/print/c_15.jpg",
+            "title": "Begonia, Kohlrabi, Pelargonium",
+            "edition": "3/5"
+        },
+            {
+            "id": "h_73",
+            "image": "img/print/h_73.jpg",
+            "title": "Persicaria amplexicaulis",
+            "edition": "2/5"
         },
         {
             "id": "c_19",
             "image": "img/print/c_19.jpg",
             "title": "Equisetum and Meconopsis",
-            "edition": "1/5"
-        },
-        {
-            "id": "c_16",
-            "image": "img/print/c_16.jpg",
-            "title": "Dietes from Durban",
-            "edition": "1/5"
-        },
-        {
-            "id": "c_21",
-            "image": "img/print/c_21.jpg",
-            "title": "Surprisingly, a chrysanthemum",
-            "edition": "1/5"
-        },
-        {
-            "id": "c_17",
-            "image": "img/print/c_17.jpg",
-            "title": "Liriodendron leaf box with Eucalyptus stitches",
-            "edition": "1/5"
-        },
-        {
-            "id": "c_18",
-            "image": "img/print/c_18.jpg",
-            "title": "I never liked this arrangement",
             "edition": "1/5"
         },
         {
@@ -49,17 +90,19 @@
             "edition": "1/5"
         },
         {
+            "id": "c_18",
+            "image": "img/print/c_18.jpg",
+            "title": "I never liked this arrangement",
+            "edition": "1/5"
+        },
+
+        {
             "id": "c_8",
             "image": "img/print/c_8.jpg",
             "title": "Clematis",
             "edition": "1/5"
         },
-        {
-            "id": "c_15",
-            "image": "img/print/c_15.jpg",
-            "title": "Begonia, Kohlrabi, Pelargonium",
-            "edition": "2/5"
-        },
+
         {
             "id": "c_7",
             "image": "img/print/c_7.jpg",
@@ -70,7 +113,7 @@
             "id": "c_2",
             "image": "img/print/c_2.jpg",
             "title": "Edinburgh pansies",
-            "edition": "1/5"
+            "edition": "2/5"
         },
         {
             "id": "h_74",
@@ -78,12 +121,7 @@
             "title": "Salix alba",
             "edition": "1/5"
         },
-        {
-            "id": "h_73",
-            "image": "img/print/h_73.jpg",
-            "title": "Persicaria amplexicaulis",
-            "edition": "1/5"
-        },
+
         {
             "id": "c_24",
             "image": "img/print/c_24.jpg",
@@ -114,17 +152,12 @@
             "title": "Strongylodon macrobotrys, mostly",
             "edition": "1/5"
         },
-        {
-            "id": "c_14",
-            "image": "img/print/c_14.jpg",
-            "title": "Tacca chantrieri (Bat flowers)",
-            "edition": "1/5"
-        },
+
         {
             "id": "h_57",
             "image": "img/print/h_57.jpg",
             "title": "Vriesea splendens, Plantago lanceolata",
-            "edition": "2/5"
+            "edition": "3/5"
         },
         {
             "id": "c_3",
@@ -144,48 +177,23 @@
             "title": "Sideroxylon inerme",
             "edition": "4/5"
         },
-        {
-            "id": "h_48",
-            "image": "img/print/h_48.jpg",
-            "title": "Billbergia nutans",
-            "edition": "1/5"
-        },
-        {
-            "id": "h_47",
-            "image": "img/print/h_47.jpg",
-            "title": "Aechmea gamosepala",
-            "edition": "2/5"
-        },
+
+
         {
             "id": "c_13",
             "image": "img/print/c_13.jpg",
             "title": "Isolation flowers and Mac's summer coat",
             "edition": "2/5"
         },
-        {
-            "id": "c_4",
-            "image": "img/print/c_4.jpg",
-            "title": "Woven Phlox & one Delphinium",
-            "edition": "1/5"
-        },
+
         {
             "id": "h_46",
             "image": "img/print/h_46.jpg",
             "title": "Avena fatua, Papaver aculeatum",
             "edition": "4/5"
         },
-        {
-            "id": "h_45",
-            "image": "img/print/h_45.jpg",
-            "title": "Salix carprea, Orchid",
-            "edition": "1/5"
-        },
-        {
-            "id": "c_6",
-            "image": "img/print/c_6.jpg",
-            "title": "Six of the bests",
-            "edition": "1/5"
-        },
+
+
         {
             "id": "h_41",
             "image": "img/print/h_41.jpg",
@@ -215,12 +223,6 @@
             "image": "img/print/h_37.jpg",
             "title": "Aloe ferox, Aloe arborescens",
             "edition": "1/5"
-        },
-        {
-            "id": "c_11",
-            "image": "img/print/c_11.jpg",
-            "title": "Ode to Stark Ayres",
-            "edition": "3/5"
         },
         {
             "id": "c_9",
@@ -253,12 +255,6 @@
             "edition": "2/5"
         },
         {
-            "id": "h_14",
-            "image": "img/print/h_14.jpg",
-            "title": "Tulipa gesneriana",
-            "edition": "1/5"
-        },
-        {
             "id": "h_6",
             "image": "img/print/h_6.jpg",
             "title": "Leucadendron salignum",
@@ -271,29 +267,16 @@
             "edition": "3/5"
         },
         {
-            "id": "h_84",
-            "image": "img/print/h_84.jpg",
-            "title": "Print 84",
-            "edition": "Edition 1/1"
+
         },
-        {
-            "id": "h_80",
-            "image": "img/print/h_80.jpg",
-            "title": "Stachyurus chinensis",
-            "edition": "2/5"
-        },
+
         {
             "id": "h_55",
             "image": "img/print/h_55.jpg",
             "title": "Tipuana tipu",
             "edition": "1/5"
         },
-        {
-            "id": "h_18",
-            "image": "img/print/h_18.jpg",
-            "title": "Leonitis leonorus, Nasturtium",
-            "edition": "3/5"
-        },
+
         {
             "id": "h_17",
             "image": "img/print/h_17.jpg",
@@ -304,6 +287,40 @@
             "id": "h_20",
             "image": "img/print/h_20.jpg",
             "title": "Craspedia globosa",
+            "edition": "Sold out"
+        },{
+            "id": "c_16",
+            "image": "img/print/c_16.jpg",
+            "title": "Dietes from Durban",
+            "edition": "1/5"
+        },
+        {
+            "id": "c_21",
+            "image": "img/print/c_21.jpg",
+            "title": "Surprisingly, a chrysanthemum",
+            "edition": "1/5"
+        },
+        {
+            "id": "c_17",
+            "image": "img/print/c_17.jpg",
+            "title": "Liriodendron leaf box with Eucalyptus stitches",
+            "edition": "1/5"
+        }
+                {
+            "id": "h_89",
+            "image": "img/print/h_89.jpg",
+            "title": "Gloriosa superba",
+            "edition": "Sold out"
+        },{
+            "id": "c_90",
+            "image": "img/print/c_90.jpg",
+            "title": "Bauhinia tomentosa",
+            "edition": "Sold out"
+        },
+        {
+            "id": "c_92",
+            "image": "img/print/c_92.jpg",
+            "title": "Ipomoea",
             "edition": "Sold out"
         }
     ]
