@@ -18,12 +18,12 @@
             "title": "Tacca chantrieri (Bat flowers)",
             "edition": "2/5"
         },
-                {
-            "id": "h_88",
-            "image": "img/print/h_88.jpg",
-            "title": "Anemone hupehensis",
-            "edition": "2/5"
-        },
+                        {
+            "id": "c_4",
+            "image": "img/print/c_4.jpg",
+            "title": "Woven Phlox & one Delphinium",
+            "edition": "1/5"
+        }, 
         {
             "id": "h_86",
             "image": "img/print/h_86.jpg",
@@ -65,11 +65,11 @@
             "title": "Salix carprea, Orchid",
             "edition": "1/5"
         },
-                {
-            "id": "c_4",
-            "image": "img/print/c_4.jpg",
-            "title": "Woven Phlox & one Delphinium",
-            "edition": "1/5"
+               {
+            "id": "h_88",
+            "image": "img/print/h_88.jpg",
+            "title": "Anemone hupehensis",
+            "edition": "2/5"
         },
             {
             "id": "h_73",
