@@ -1,24 +1,7 @@
 {
     "prints": [
        
-                {
-            "id": "h_48",
-            "image": "img/print/h_48.jpg",
-            "title": "Billbergia nutans",
-            "edition": "3/5"
-        },
-                {
-            "id": "h_47",
-            "image": "img/print/h_47.jpg",
-            "title": "Aechmea gamosepala",
-            "edition": "2/5"
-        },
-                {
-            "id": "c_14",
-            "image": "img/print/c_14.jpg",
-            "title": "Tacca chantrieri (Bat flowers)",
-            "edition": "2/5"
-        },
+
         {
             "id": "h_88",
             "image": "img/print/h_88.jpg",
@@ -36,6 +19,24 @@
             "image": "img/print/c_15.jpg",
             "title": "Begonia, Kohlrabi, Pelargonium",
             "edition": "3/5"
+        },
+                        {
+            "id": "h_48",
+            "image": "img/print/h_48.jpg",
+            "title": "Billbergia nutans",
+            "edition": "3/5"
+        },
+                {
+            "id": "h_47",
+            "image": "img/print/h_47.jpg",
+            "title": "Aechmea gamosepala",
+            "edition": "2/5"
+        },
+                {
+            "id": "c_14",
+            "image": "img/print/c_14.jpg",
+            "title": "Tacca chantrieri (Bat flowers)",
+            "edition": "2/5"
         },
          {
             "id": "h_80",
